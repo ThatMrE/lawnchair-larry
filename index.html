@@ -5,20 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lawnchair Larry Half Marathon</title>
   <meta name="description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <link rel="canonical" href="https://lawnchairlarry.org/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lawnchair Larry Half Marathon">
+  <meta property="og:url" content="https://lawnchairlarry.org/">
+  <meta property="og:title" content="Lawnchair Larry Half Marathon">
+  <meta property="og:description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <meta property="og:image" content="https://lawnchairlarry.org/images/hero-balloon.jpg">
+  <meta property="og:image:alt" content="Colorful weather balloons lifting a person in a lawn chair into a clear blue sky.">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="1200">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lawnchair Larry Half Marathon">
+  <meta name="twitter:description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <meta name="twitter:image" content="https://lawnchairlarry.org/images/hero-balloon.jpg">
+  <meta name="twitter:image:alt" content="Colorful weather balloons lifting a person in a lawn chair into a clear blue sky.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
   <style>
     :root {
       --sky: #6ab4e8;
-      --sky-dark: #2d7ab5;
+      --sky-light: #d4f0ff;
+      --sky-dark: #1e5f96;
       --navy: #0d1f35;
       --navy2: #142840;
       --white: #ffffff;
       --cream: #f8f5ef;
       --yellow: #f5c842;
       --red: #e03030;
-      --muted: rgba(13,31,53,0.55);
+      --muted: rgba(13,31,53,0.75);
       --border: rgba(13,31,53,0.1);
     }
 
@@ -107,10 +124,13 @@
     }
 
     .hero-video-wrap {
+      display: none;
       position: absolute;
       inset: 0;
       pointer-events: none;
     }
+
+    .hero-video-wrap.is-active { display: block; }
 
     .hero-video-wrap iframe {
       position: absolute;
@@ -128,7 +148,7 @@
     .hero-bg-overlay {
       position: absolute;
       inset: 0;
-      background: rgba(5, 15, 30, 0.55);
+      background: rgba(5, 15, 30, 0.68);
     }
 
     .hero-content {
@@ -143,7 +163,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--sky);
+      color: var(--sky-light);
       margin-bottom: 1rem;
     }
 
@@ -421,7 +441,6 @@
       font-weight: 700;
       color: var(--navy);
       margin-bottom: 0.75rem;
-      cursor: pointer;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
@@ -452,7 +471,6 @@
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--navy2);
-      opacity: 0.7;
       margin-bottom: 0.75rem;
     }
 
@@ -467,7 +485,7 @@
     .about-band p {
       font-size: 1rem;
       line-height: 1.8;
-      color: rgba(13,31,53,0.8);
+      color: rgba(13,31,53,0.9);
       margin-bottom: 1rem;
       max-width: 720px;
     }
@@ -517,8 +535,14 @@
 
     footer p {
       font-size: 0.72rem;
-      color: rgba(255,255,255,0.25);
+      color: rgba(255,255,255,0.72);
       letter-spacing: 0.05em;
+    }
+
+    footer a {
+      color: var(--sky);
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
     }
 
     /* ── RESPONSIVE ── */
@@ -529,6 +553,16 @@
       .race-info { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
       .faq-section, .about-band, .footer-cta { padding: 4rem 1.5rem; }
       footer { flex-direction: column; padding: 1.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .nav-cta:hover,
+      .btn-yellow:hover,
+      .btn-outline-white:hover,
+      .btn-tickets:hover {
+        transform: none;
+      }
     }
   </style>
 </head>
@@ -549,9 +583,8 @@
       <div class="hero-bg-fallback"></div>
       <div class="hero-video-wrap">
         <iframe
-          src="https://www.youtube.com/embed/EHZRLBRaOcU?autoplay=1&mute=1&loop=1&playlist=EHZRLBRaOcU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&enablejsapi=1"
+          data-src="https://www.youtube.com/embed/EHZRLBRaOcU?autoplay=1&mute=1&loop=1&playlist=EHZRLBRaOcU&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
           allow="autoplay; encrypted-media"
-          allowfullscreen
           title="Lawnchair Larry background video"
         ></iframe>
       </div>
@@ -690,8 +723,19 @@
   <footer>
     <span class="f-logo">&#127878; Lawnchair Larry Half Marathon</span>
     <p>San Pedro, CA &middot; July 2nd &middot; lawnchairlarry.org</p>
-    <p>&copy; 2025 Lawnchair Larry Half Marathon &middot; <a href="https://www.eventbrite.com/e/lawnchair-larry-half-marathon-tickets-369879889707" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.4);">Eventbrite</a></p>
+    <p>&copy; 2025 Lawnchair Larry Half Marathon &middot; <a href="https://www.eventbrite.com/e/lawnchair-larry-half-marathon-tickets-369879889707" target="_blank" rel="noopener">Eventbrite</a></p>
   </footer>
+
+  <script>
+    (function () {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      var wrap = document.querySelector(".hero-video-wrap");
+      var frame = wrap && wrap.querySelector("iframe");
+      if (!frame || !frame.getAttribute("data-src")) return;
+      frame.src = frame.getAttribute("data-src");
+      wrap.classList.add("is-active");
+    })();
+  </script>
 
 </body>
 </html>

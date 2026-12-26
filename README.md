@@ -1,6 +1,6 @@
 # Lawnchair Larry Half Marathon
 
-Website for the 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure.
+Website for the 3rd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure.
 
 13.4 miles from where Larry Walters launched on July 2, 1982 to where he landed, raising money for mental health awareness.
 

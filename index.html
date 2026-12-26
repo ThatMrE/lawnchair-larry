@@ -4,21 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lawnchair Larry Half Marathon</title>
-  <meta name="description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <meta name="description" content="The 3rd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. Saturday, July 3rd, 2027.">
   <link rel="canonical" href="https://lawnchairlarry.org/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lawnchair Larry Half Marathon">
   <meta property="og:url" content="https://lawnchairlarry.org/">
   <meta property="og:title" content="Lawnchair Larry Half Marathon">
-  <meta property="og:description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <meta property="og:description" content="The 3rd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. Saturday, July 3rd, 2027.">
   <meta property="og:image" content="https://lawnchairlarry.org/images/hero-balloon.jpg">
   <meta property="og:image:alt" content="Colorful weather balloons lifting a person in a lawn chair into a clear blue sky.">
   <meta property="og:image:width" content="900">
   <meta property="og:image:height" content="1200">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lawnchair Larry Half Marathon">
-  <meta name="twitter:description" content="The 2nd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. July 2nd.">
+  <meta name="twitter:description" content="The 3rd Annual Elliot Roth's San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run Race for the Cure. 13.4 miles. Saturday, July 3rd, 2027.">
   <meta name="twitter:image" content="https://lawnchairlarry.org/images/hero-balloon.jpg">
   <meta name="twitter:image:alt" content="Colorful weather balloons lifting a person in a lawn chair into a clear blue sky.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -205,8 +205,9 @@
       background: transparent;
       color: var(--white);
       border: 2px solid rgba(255,255,255,0.5);
-      margin-left: 1rem;
     }
+
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: flex-end; }
     .btn-outline-white:hover { border-color: white; background: rgba(255,255,255,0.1); }
 
     /* ── QUOTE ── */
@@ -405,6 +406,63 @@
 
     .full-title-band h2 span { color: var(--yellow); }
 
+    /* ── DONATE ── */
+    .donate-band {
+      background: var(--yellow);
+      color: var(--navy);
+      padding: 5rem 3rem;
+      text-align: center;
+    }
+
+    .donate-band .eyebrow {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 0.75rem;
+    }
+
+    .donate-band h2 {
+      font-family: 'Anton', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      letter-spacing: 0.03em;
+      line-height: 1;
+      margin-bottom: 1.25rem;
+    }
+
+    .donate-band p {
+      font-size: 1rem;
+      line-height: 1.7;
+      max-width: 620px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .btn-donate {
+      display: inline-block;
+      padding: 1.1rem 3rem;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 0.5rem 0 1.25rem;
+      transition: background 0.2s;
+    }
+    .btn-donate:hover { background: var(--sky-dark); }
+
+    .donate-band .donate-handle {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .donate-band .donate-fine {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
     /* ── FAQ ── */
     .faq-section {
       max-width: 800px;
@@ -550,8 +608,9 @@
       nav { padding: 0.9rem 1.25rem; }
       .hero { align-items: flex-start; padding: 7rem 1.5rem 4rem; }
       .hero-content { text-align: left; max-width: 100%; }
+      .hero-actions { justify-content: flex-start; }
       .race-info { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
-      .faq-section, .about-band, .footer-cta { padding: 4rem 1.5rem; }
+      .faq-section, .about-band, .footer-cta, .donate-band { padding: 4rem 1.5rem; }
       footer { flex-direction: column; padding: 1.5rem; }
     }
 
@@ -594,8 +653,9 @@
       <p class="hero-eyebrow">Lawnchair Larry Half Marathon</p>
       <h1>Dream<br>Big</h1>
       <p class="hero-sub">You can do great things. You can run a half-marathon. You can help raise money for a cause.</p>
-      <div>
+      <div class="hero-actions">
         <a href="https://www.eventbrite.com/e/lawnchair-larry-half-marathon-tickets-369879889707" target="_blank" rel="noopener" class="btn btn-yellow">Sign Up</a>
+        <a href="#donate" class="btn btn-outline-white">Donate</a>
         <a href="#about" class="btn btn-outline-white">Learn More</a>
       </div>
     </div>
@@ -644,11 +704,11 @@
     </div>
 
     <div class="event-card">
-      <div class="event-date">July 2nd</div>
-      <div class="event-year">Saturday &middot; 2026</div>
+      <div class="event-date">July 3rd</div>
+      <div class="event-year">Saturday &middot; 2027</div>
       <div class="event-row">
         <span class="event-label">When</span>
-        <span class="event-val">Saturday, July 2nd @ 7:00am</span>
+        <span class="event-val">Saturday, July 3rd, 2027 @ 7:00am</span>
       </div>
       <div class="event-row">
         <span class="event-label">Starting Line</span>
@@ -669,8 +729,18 @@
   <!-- FULL OFFICIAL TITLE -->
   <div class="full-title-band">
     <h2>
-      <span>2nd Annual</span> Elliot Roth&rsquo;s San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run <span>Race for the Cure</span>
+      <span>3rd Annual</span> Elliot Roth&rsquo;s San Pedro Lawnchair Larry Memorial Celebrity Half-Marathon Chronic Depression Awareness Pro-Am Fun Run <span>Race for the Cure</span>
     </h2>
+  </div>
+
+  <!-- DONATE -->
+  <div id="donate" class="donate-band">
+    <p class="eyebrow">Can&rsquo;t Run? Chip In.</p>
+    <h2>Donate</h2>
+    <p>Send any amount on Venmo. Donations pay for the race first (shirts, balloons, water, snacks and the support vehicles). Everything left over is donated to a mental health organization.</p>
+    <a href="https://venmo.com/u/elliot-roth" target="_blank" rel="noopener" class="btn-donate">Donate on Venmo &rarr;</a>
+    <p class="donate-handle">@elliot-roth on Venmo &middot; note: &ldquo;Lawnchair Larry&rdquo;</p>
+    <p class="donate-fine">Donations go to race organizer Elliot Roth&rsquo;s personal Venmo, not to a registered charity, so they are not tax-deductible.</p>
   </div>
 
   <!-- FAQ -->
@@ -687,6 +757,11 @@
     <div class="faq-item">
       <h3>What does my ticket cover?</h3>
       <p>Your ticket covers a t-shirt, balloon, race support and additional snacks, water and more during the run.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Where do donations go?</h3>
+      <p>Donations are sent by Venmo to race organizer Elliot Roth (<a href="https://venmo.com/u/elliot-roth" target="_blank" rel="noopener" style="text-decoration:underline;">@elliot-roth</a>). They cover the cost of putting on the race first. Whatever is left over is donated to a mental health organization. Because the money goes to a person and not a registered charity, donations are not tax-deductible.</p>
     </div>
 
     <div class="faq-item">
@@ -722,7 +797,7 @@
   <!-- FOOTER -->
   <footer>
     <span class="f-logo">&#127878; Lawnchair Larry Half Marathon</span>
-    <p>San Pedro, CA &middot; July 2nd &middot; lawnchairlarry.org</p>
+    <p>San Pedro, CA &middot; July 3rd, 2027 &middot; lawnchairlarry.org</p>
     <p>&copy; 2025 Lawnchair Larry Half Marathon &middot; <a href="https://www.eventbrite.com/e/lawnchair-larry-half-marathon-tickets-369879889707" target="_blank" rel="noopener">Eventbrite</a></p>
   </footer>
 
